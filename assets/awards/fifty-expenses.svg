@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="340" viewBox="0 0 300 340">
+<rect width="300" height="340" rx="30" fill="#fff8f1"/>
+<circle cx="150" cy="135" r="102" fill="#a67c23" opacity=".16"/>
+<circle cx="150" cy="135" r="82" fill="#a67c23"/>
+<path d="M92 209 L82 316 L150 279 L218 316 L208 209" fill="#a67c23" opacity=".75"/>
+<text x="150" y="166" text-anchor="middle" font-size="70" font-family="Apple Color Emoji,Segoe UI Emoji,Arial">💰</text>
+<text x="150" y="298" text-anchor="middle" font-size="20" font-weight="900" font-family="Arial" fill="#302720">Хозяин казны</text>
+</svg>
